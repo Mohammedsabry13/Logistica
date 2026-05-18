@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Logistica — Professional Logistics & Supply Chain Solutions" />
+  <title>Logistica — Logistics &amp; Supply Chain</title>
+
+  <!-- ── Preconnect ───────────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- ── Fonts ────────────────────────────────────────────── -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+
+  <!-- ── Vendor CSS ────────────────────────────────────────── -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- ── Font Awesome ──────────────────────────────────────────── -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- ── Site CSS ──────────────────────────────────────────── -->
+  <link rel="stylesheet" href="assets/css/page-1.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header id="main-header" class="header-fixed" role="banner">
+    <div class="header-inner p-auto px-lg-auto">
+      <div class="d-flex align-items-center justify-content-around header-row">
+
+        <!-- Logo -->
+        <a href="/" class="logo-text">Logistica.</a>
+
+        <!-- Desktop Navigation -->
+        <nav class="d-none d-lg-flex align-items-stretch header-nav" role="navigation" aria-label="Main navigation">
+          <ul class="d-flex align-items-stretch list-unstyled m-0 p-0 header-nav-list">
+            <li class="d-flex align-items-stretch">
+              <a href="#" class="nav-item-link d-flex align-items-center px-4">Home</a>
+            </li>
+            <li class="d-flex align-items-stretch">
+              <a href="#about" class="nav-item-link d-flex align-items-center px-4">About Us</a>
+            </li>
+            <li class="d-flex align-items-stretch">
+              <a href="#services" class="nav-item-link d-flex align-items-center px-4">Services</a>
+            </li>
+            <li class="d-flex align-items-stretch">
+              <a href="#projects" class="nav-item-link d-flex align-items-center px-4">Projects</a>
+            </li>
+            <li class="d-flex align-items-stretch">
+              <a href="#news" class="nav-item-link d-flex align-items-center px-4">News</a>
+            </li>
+            <li class="d-flex align-items-stretch">
+              <a href="#contact" class="nav-item-link d-flex align-items-center px-4">Contact</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Mobile Toggle -->
+        <button class="d-lg-none mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false"
+          aria-controls="mobileMenu">
+          <i class="bi bi-list" id="toggleIcon" aria-hidden="true"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu d-lg-none" id="mobileMenu" aria-label="Mobile navigation" aria-hidden="true">
+      <ul class="list-unstyled p-3 m-0">
+        <li><a href="#" class="mobile-nav-item">Home</a></li>
+        <li><a href="#about" class="mobile-nav-item">About Us</a></li>
+        <li><a href="#services" class="mobile-nav-item">Services</a></li>
+        <li><a href="#projects" class="mobile-nav-item">Projects</a></li>
+        <li><a href="#news" class="mobile-nav-item">News</a></li>
+        <li><a href="#contact" class="mobile-nav-item">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SLIDER
+    ============================================================ -->
+    <section id="hero" class="hero-slider" aria-label="Hero slider">
+
+      <div class="slides-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="slide active" data-index="0">
+          <div class="slide-bg" data-bg="assets/image/page-1/1.jpeg"></div>
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="slide-content">
+            <span class="slide-subtitle">Driving Commerce</span>
+            <h1 class="slide-title">Logistics Excellence: Beyond Boundaries</h1>
+            <p class="slide-excerpt">
+              Optimized logistics can reduce transportation, storage, and inventory
+              costs, leading to higher profitability.
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide" data-index="1">
+          <div class="slide-bg" data-bg="assets/image/page-1/2.jpeg"></div>
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="slide-content">
+            <span class="slide-subtitle">Delivering Success</span>
+            <h1 class="slide-title">Efficiency in Motion, Logistics in Action</h1>
+            <p class="slide-excerpt">
+              Timely deliveries, accurate order fulfillment, and proper handling of
+              goods contribute to customer satisfaction.
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide" data-index="2">
+          <div class="slide-bg" data-bg="assets/image/page-1/3.jpeg"></div>
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="slide-content">
+            <span class="slide-subtitle">Balancing Act</span>
+            <h1 class="slide-title">Mastering Movement, Defining Logistics</h1>
+            <p class="slide-excerpt">
+              Well-managed logistics can provide a competitive edge by offering
+              faster delivery, better service, and lower costs.
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide" data-index="3">
+          <div class="slide-bg" data-bg="assets/image/page-1/4.jpeg"></div>
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="slide-content">
+            <span class="slide-subtitle">Logistics Excellence</span>
+            <h1 class="slide-title">Efficient <br /> Logistics</h1>
+            <p class="slide-excerpt">
+              Robust logistics systems can help businesses better respond to
+              disruptions and changes in the global marketplace.
+            </p>
+          </div>
+        </div>
+
+      </div><!-- /.slides-wrapper -->
+
+      <!-- Slide Number Navigation -->
+      <nav class="slide-numbers" aria-label="Slide navigation">
+        <button class="slide-num active" data-slide="0" aria-current="true" aria-label="Slide 1">
+          <span class="slide-num-line" aria-hidden="true"></span>
+          <span>01</span>
+        </button>
+        <button class="slide-num" data-slide="1" aria-label="Slide 2">
+          <span class="slide-num-line" aria-hidden="true"></span>
+          <span>02</span>
+        </button>
+        <button class="slide-num" data-slide="2" aria-label="Slide 3">
+          <span class="slide-num-line" aria-hidden="true"></span>
+          <span>03</span>
+        </button>
+        <button class="slide-num" data-slide="3" aria-label="Slide 4">
+          <span class="slide-num-line" aria-hidden="true"></span>
+          <span>04</span>
+        </button>
+      </nav>
+
+      <!-- Social Links -->
+      <aside class="hero-socials" aria-label="Social media links">
+        <a href="#" class="hero-social-link" aria-label="Facebook">Facebook</a>
+        <a href="#" class="hero-social-link" aria-label="Twitter">Twitter</a>
+        <a href="#" class="hero-social-link" aria-label="Instagram">Instagram</a>
+      </aside>
+
+      <!-- Decorative Element -->
+      <div class="hero-semicircle" aria-hidden="true"></div>
+
+    </section>
+
+
+    <!-- ============================================================
+         CAPABILITIES / SERVICES
+    ============================================================ -->
+    <section id="services" class="section-capabilities py-section bg-white">
+      <div class="container">
+        <div class="row flex-lg-nowrap gap-5">
+
+          <!-- Left: Content -->
+          <div class="col-12 col-lg-7">
+            <a href="#" class="btn-underline mb-4 d-inline-flex align-items-center gap-2">
+              All Services <i class="bi bi-arrow-up-right"></i>
+            </a>
+            <h2 class="display-title mb-3 qodef-m-title" id="capabilitiesTitle">
+              Logistics<br />Capabilities
+            </h2>
+            <hr class="why-divider mt-4 mb-5" />
+            <h3 class="subtitle-md mb-4">Delivering Possibilities, On Time</h3>
+            <p class="text-muted-custom mb-5">
+              At Logistica, we are more than just a logistics company — we are the architects
+              of seamless supply chains, the navigators of global trade, and the enablers of
+              business growth.
+            </p>
+            <div class="row">
+              <div class="col-6">
+                <div class="service-item">
+                  <span class="service-plus" aria-hidden="true">+</span> Warehousing and Distribution
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="service-item">
+                  <span class="service-plus" aria-hidden="true">+</span> Freight Forwarding
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="service-item">
+                  <span class="service-plus" aria-hidden="true">+</span> Supply Chain Management
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="service-item">
+                  <span class="service-plus" aria-hidden="true">+</span> E-commerce Logistics
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="service-item">
+                  <span class="service-plus" aria-hidden="true">+</span> Last-Mile Delivery
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="service-item">
+                  <span class="service-plus" aria-hidden="true">+</span> Cold Chain Logistics
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Stats -->
+          <div class="col-12 col-lg-5 d-flex flex-column justify-content-center">
+            <div class="stats-list">
+              <div class="stat-item pt-4 mb-5 observe-stat" data-target="100">
+                <div class="stat-value outline-num" data-target="100">0%</div>
+                <div class="border-top label-caps mt-3">On-Time Deliveries</div>
+              </div>
+              <div class="stat-item pt-4 mb-5 observe-stat" data-target="95">
+                <div class="stat-value outline-num" data-target="95">0%</div>
+                <div class="border-top label-caps mt-3">Global Network Coverage</div>
+              </div>
+              <div class="stat-item pt-4 observe-stat" data-target="90">
+                <div class="stat-value outline-num" data-target="90">0%</div>
+                <div class="border-top label-caps mt-3">Cross-Border Efficiency</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         PROCESS FLOW
+    ============================================================ -->
+    <section id="process" class="section-process">
+
+      <!-- Background Image -->
+      <div class="process-hero-img" style="background-image: url('assets/image/page-1/10.jpeg');" role="img"
+        aria-label="Cargo ship background">
+        <div class="process-overlay-lr" aria-hidden="true"></div>
+        <div class="process-overlay-bottom" aria-hidden="true"></div>
+      </div>
+
+      <!-- Marquee Ticker -->
+      <div class="process-ticker" aria-hidden="true">
+        <div class="ticker-track" id="tickerTrack">
+          <!-- Original items -->
+          <span class="ticker-item">WAREHOUSING AND DISTRIBUTION <span class="ticker-dot"></span></span>
+          <span class="ticker-item">FREIGHT FORWARDING <span class="ticker-dot"></span></span>
+          <span class="ticker-item">SUPPLY CHAIN MANAGEMENT <span class="ticker-dot"></span></span>
+          <span class="ticker-item">E-COMMERCE LOGISTICS <span class="ticker-dot"></span></span>
+          <span class="ticker-item">CUSTOMS BROKERAGE <span class="ticker-dot"></span></span>
+          <span class="ticker-item">LAST MILE DELIVERY <span class="ticker-dot"></span></span>
+          <!-- Duplicated for seamless infinite loop -->
+          <span class="ticker-item">WAREHOUSING AND DISTRIBUTION <span class="ticker-dot"></span></span>
+          <span class="ticker-item">FREIGHT FORWARDING <span class="ticker-dot"></span></span>
+          <span class="ticker-item">SUPPLY CHAIN MANAGEMENT <span class="ticker-dot"></span></span>
+          <span class="ticker-item">E-COMMERCE LOGISTICS <span class="ticker-dot"></span></span>
+          <span class="ticker-item">CUSTOMS BROKERAGE <span class="ticker-dot"></span></span>
+          <span class="ticker-item">LAST MILE DELIVERY <span class="ticker-dot"></span></span>
+        </div>
+      </div>
+
+      <!-- Process Steps -->
+      <div class="process-steps-bg py-5">
+        <div class="container-fluid px-4 px-md-5">
+
+          <!-- Icons Row -->
+          <div class="process-icons-row mb-4">
+            <div class="process-line" aria-hidden="true"></div>
+            <div class="process-icon-wrap">
+              <div class="process-icon-circle">
+                <i class="fas fa-globe-africa"></i>
+                <span class="process-num">1.</span>
+              </div>
+            </div>
+            <div class="process-icon-wrap">
+              <div class="process-icon-circle">
+                <i class="fab fa-artstation"></i>
+                <span class="process-num">2.</span>
+              </div>
+            </div>
+            <div class="process-icon-wrap">
+              <div class="process-icon-circle">
+                <i class="fab fa-digital-ocean"></i>
+                <span class="process-num">3.</span>
+              </div>
+            </div>
+            <div class="process-icon-wrap">
+              <div class="process-icon-circle">
+                <i class="fa-brands fa-creative-commons-sa"></i>
+                <span class="process-num">4.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Steps Text -->
+          <div class="row position-relative z-3">
+            <div class="col-6 col-md-3">
+              <h4 class="process-step-title">Order Placement</h4>
+              <p class="process-step-desc">
+                The process begins when a customer places an order for goods through
+                various channels.
+              </p>
+            </div>
+            <div class="col-6 col-md-3">
+              <h4 class="process-step-title">Inventory Management</h4>
+              <p class="process-step-desc">
+                Managing inventory involves monitoring stock levels and replenishing
+                items as needed.
+              </p>
+            </div>
+            <div class="col-6 col-md-3">
+              <h4 class="process-step-title">Warehousing &amp; Storage</h4>
+              <p class="process-step-desc">
+                Goods are stored in warehouses or distribution centers for efficient
+                inventory management.
+              </p>
+            </div>
+            <div class="col-6 col-md-3">
+              <h4 class="process-step-title">Transportation</h4>
+              <p class="process-step-desc">
+                Select appropriate transportation modes based on distance, cost, and
+                speed requirements.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         WHY CHOOSE US
+    ============================================================ -->
+    <section id="about" class="section-why py-section bg-white">
+      <div class="container">
+
+        <div class="d-flex align-items-start justify-content-between mb-0">
+          <h2 class="why-main-title qodef-m-title" id="whyTitle">Why Choose Us</h2>
+          <a href="#" class="why-top-link mt-3">
+            About Us <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+        <hr class="why-divider mt-4 mb-5" />
+        <p class="why-subtitle mb-5">We Bridge Distances, We Deliver Dreams</p>
+
+        <div class="row align-items-start">
+
+          <!-- Left: Tabs + Metrics -->
+          <div class="col-12 col-lg-6">
+
+            <!-- Tab Buttons + Content -->
+            <div class="d-flex gap-4 mb-5">
+              <div class="why-tab-buttons d-flex flex-column gap-2 pt-1" role="tablist" aria-label="About us tabs">
+                <button class="why-tab-btn active" data-tab="history" role="tab" aria-selected="true"
+                  aria-controls="tabHistory">History</button>
+                <button class="why-tab-btn" data-tab="mission" role="tab" aria-selected="false"
+                  aria-controls="tabMission">Mission</button>
+                <button class="why-tab-btn" data-tab="vision" role="tab" aria-selected="false"
+                  aria-controls="tabVision">Vision</button>
+              </div>
+
+              <div class="why-tab-content flex-fill">
+                <p class="why-tab-text" id="tabHistory" role="tabpanel">
+                  At Logistica, we are more than just a logistics company — we are the
+                  architects of seamless supply chains, the navigators of global trade,
+                  and the enablers of business growth. Founded in 1984, Logistica began
+                  as a vision to redefine logistics.
+                </p>
+                <p class="why-tab-text d-none" id="tabMission" role="tabpanel">
+                  Our mission is to empower businesses by providing world-class logistics
+                  and transportation services that are reliable, efficient, and cost-effective.
+                  We aim to be a trusted partner for our clients.
+                </p>
+                <p class="why-tab-text d-none" id="tabVision" role="tabpanel">
+                  Our vision is to be the world's most valued logistics partner, recognized
+                  for our commitment to excellence, sustainability, and customer satisfaction.
+                </p>
+              </div>
+            </div>
+
+            <!-- Metrics / Progress Bars -->
+            <div class="why-metrics" id="whyMetrics">
+              <div class="metric-item mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span class="metric-label">Order Received</span>
+                  <span class="metric-pct" data-target="95">0%</span>
+                </div>
+                <div class="metric-track">
+                  <div class="metric-bar" data-width="95"></div>
+                </div>
+              </div>
+              <div class="metric-item mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span class="metric-label">Customs Processing</span>
+                  <span class="metric-pct" data-target="85">0%</span>
+                </div>
+                <div class="metric-track">
+                  <div class="metric-bar" data-width="85"></div>
+                </div>
+              </div>
+              <div class="metric-item">
+                <div class="d-flex justify-content-between mb-2">
+                  <span class="metric-label">Customs Clearance</span>
+                  <span class="metric-pct" data-target="75">0%</span>
+                </div>
+                <div class="metric-track">
+                  <div class="metric-bar" data-width="75"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: Card Stack -->
+          <div class="col-12 col-lg-6 mt-5">
+            <div class="card-stack-wrapper">
+              <div class="card-stack" id="cardStack" aria-label="Image gallery">
+                <div class="stack-card" data-img="0">
+                  <img src="assets/image/page-1/20.jpeg" alt="Shipping operations" />
+                </div>
+                <div class="stack-card" data-img="1">
+                  <img src="assets/image/page-1/5.jpeg" alt="Aerial cargo view" />
+                </div>
+                <div class="stack-card" data-img="2">
+                  <img src="assets/image/page-1/17.jpeg" alt="Warehouse interior" />
+                </div>
+                <div class="stack-card" data-img="3">
+                  <img src="assets/image/page-1/18.jpeg" alt="Truck on highway" />
+                </div>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3 mt-4">
+              <button class="stack-arrow" id="stackPrev" aria-label="Previous image">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button class="stack-arrow" id="stackNext" aria-label="Next image">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         GALLERY SLIDER (3-Image Carousel)
+    ============================================================ -->
+    <section class="lgs-carousel-section" aria-label="Image gallery carousel">
+      <div class="container-fluid px-0">
+        <div class="lgs-carousel-relative">
+
+          <button class="lgs-arrow-btn lgs-arrow-left" aria-label="Previous slide">&#8592;</button>
+
+          <!--
+            Strip holds 3 frames side by side: [PREV] [CURRENT] [NEXT]
+            Strip starts translated to show CURRENT (middle frame).
+            On click: slides left or right, then silently resets to center.
+          -->
+          <div class="lgs-car-strip" id="lgsCarStrip">
+
+            <!-- Frame A: Previous -->
+            <div class="lgs-car-frame" id="lgsFrameA">
+              <div class="lgs-car-f-side">
+                <div class="lgs-img-placeholder" id="lgsA_L"></div>
+              </div>
+              <div class="lgs-car-f-center">
+                <div class="lgs-img-placeholder" id="lgsA_C"></div>
+              </div>
+              <div class="lgs-car-f-side">
+                <div class="lgs-img-placeholder" id="lgsA_R"></div>
+              </div>
+            </div>
+
+            <!-- Frame B: Current (visible on load) -->
+            <div class="lgs-car-frame" id="lgsFrameB">
+              <div class="lgs-car-f-side">
+                <div class="lgs-img-placeholder" id="lgsB_L"></div>
+              </div>
+              <div class="lgs-car-f-center">
+                <div class="lgs-img-placeholder" id="lgsB_C"></div>
+              </div>
+              <div class="lgs-car-f-side">
+                <div class="lgs-img-placeholder" id="lgsB_R"></div>
+              </div>
+            </div>
+
+            <!-- Frame C: Next -->
+            <div class="lgs-car-frame" id="lgsFrameC">
+              <div class="lgs-car-f-side">
+                <div class="lgs-img-placeholder" id="lgsC_L"></div>
+              </div>
+              <div class="lgs-car-f-center">
+                <div class="lgs-img-placeholder" id="lgsC_C"></div>
+              </div>
+              <div class="lgs-car-f-side">
+                <div class="lgs-img-placeholder" id="lgsC_R"></div>
+              </div>
+            </div>
+
+          </div><!-- /.lgs-car-strip -->
+
+          <button class="lgs-arrow-btn lgs-arrow-right" aria-label="Next slide">&#8594;</button>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         PROJECT HIGHLIGHTS
+    ============================================================ -->
+    <section id="projects" class="section-projects bg-white">
+      <div class="container pt-5">
+        <div class="d-flex align-items-start justify-content-between pb-4 flex-wrap">
+          <h2 class="display-title qodef-m-title" id="triumphsTitle">Logistics Triumphs</h2>
+        </div>
+        <hr class="section-divider mb-3" />
+        <div class="d-flex align-items-start justify-content-between">
+          <p class="text-muted-custom-narratives mb-0 mt-4 pt-4">
+            Beyond Boundaries: Our Project Narratives
+          </p>
+          <a href="#" class="btn-underline mt-3 d-inline-flex align-items-center gap-1">
+            Latest Projects <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-slider mt-4 position-relative" id="projectSlider">
+        <div class="project-slider-bg" id="projectBg" role="img" aria-label="Project image"></div>
+        <div class="project-slider-overlay" aria-hidden="true"></div>
+        <div class="project-dots-v" id="projectDots" aria-label="Project navigation"></div>
+
+        <div class="project-content" id="projectContent">
+          <div class="project-accent-line" aria-hidden="true"></div>
+          <h3 class="project-title" id="projectTitle">Supply Chain</h3>
+          <a href="#" class="btn-view-project">View Project <span aria-hidden="true">→</span></a>
+          <div class="d-flex gap-2 mt-4">
+            <button class="project-arrow" id="projectPrev" aria-label="Previous project">
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <button class="project-arrow" id="projectNext" aria-label="Next project">
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         NEWS
+    ============================================================ -->
+    <section id="news" class="section-news py-section bg-white">
+      <div class="container">
+
+        <div class="d-flex align-items-start justify-content-between mb-0">
+          <div></div>
+          <a href="#" class="why-top-link mt-1">
+            Latest News <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+        <h2 class="display-title mt-2 mb-4 qodef-m-title" id="newsTitle">News Highlights</h2>
+        <hr class="section-divider mb-4" />
+        <p class="text-muted-custom-logistics mb-5 ms-5">Navigating Today's News in Logistics</p>
+
+        <!-- News Slider -->
+        <div class="lgs-news-slider-wrap px-4 px-md-5">
+          <button class="lgs-news-arrow lgs-news-prev" aria-label="Previous news">&#8592;</button>
+          <div class="lgs-news-viewport">
+            <div class="lgs-news-track" id="lgsNewsTrack">
+              <!-- Cards injected by JS -->
+            </div>
+          </div>
+          <button class="lgs-news-arrow lgs-news-next" aria-label="Next news">&#8594;</button>
+        </div>
+
+        <!-- Dots -->
+        <div class="lgs-dots-row" id="lgsNewsDots" aria-label="News pagination"></div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="contact" class="site-footer" role="contentinfo">
+
+    <!-- CTA Banner -->
+    <section class="footer-cta" aria-label="Call to action" style="background-image: url('assets/image/page-1/10.jpeg');">
+      <div class="footer-cta-overlay" aria-hidden="true"></div>
+      <div class="container text-center footer-cta-content">
+        <h2 class="footer-cta-title pb-5">Have a project in mind?</h2>
+        <a href="#" class="btn-outline-white">
+          Let's Talk <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Office Locations -->
+    <section class="footer-offices py-section bg-white" aria-label="Office locations">
+      <div class="container">
+        <div class="row">
+
+          <!-- <div class="col-12 mb-4 d-flex flex-wrap gap-4"> -->
+            <div class="col-12 col-md-4">
+              <h4 class="footer-office-title">New York Office</h4>
+              <p class="footer-office-detail">555-1296</p>
+              <p class="footer-office-detail"><a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                  data-cfemail="0f666169604f636068667c7b666c6e216c6062">[email&#160;protected]</a></p>
+              <p class="footer-office-detail mt-3">
+                123 Main Street, Suite 200<br />
+                Anytown, StateName
+              </p>
+            </div>
+  
+            <div class="col-12 col-md-4">
+              <h4 class="footer-office-title">Paris Office</h4>
+              <p class="footer-office-detail">+33 1 23 45 9966</p>
+              <p class="footer-office-detail"><a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                  data-cfemail="255544574c5665494a424c56514c46440b464a48">[email&#160;protected]</a></p>
+              <p class="footer-office-detail mt-3">
+                123 Rue de la Paix, 75002<br />
+                Paris, France
+              </p>
+            </div>
+  
+            <div class="col-12 col-md-4">
+              <h4 class="footer-office-title">Berlin Office</h4>
+              <p class="footer-office-detail">+49 30 12343693</p>
+              <p class="footer-office-detail"><a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                  data-cfemail="bfdddacdd3d6d1ffd3d0d8d6cccbd6dcde91dcd0d2">[email&#160;protected]</a></p>
+              <p class="footer-office-detail mt-3">
+                Mauerstrasse 45, 10117<br />
+                Berlin, Germany
+              </p>
+            </div>
+          <!-- </div> -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Copyright -->
+    <section class="footer-copy">
+      <div class="container">
+        <div class="pb-4">
+          <p class="text-center label-caps-copy mb-0">
+            <a href="https://iivtech.com">© 2025 iivtech</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </footer>
+
+
+  <!-- ============================================================
+       SCRIPTS
+  ============================================================ -->
+
+  <!-- Vendor JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Site JS -->
+  <script src="assets/js/page-1.js"></script>
+
+</body>
+
+</html>
