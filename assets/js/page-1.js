@@ -1,7 +1,10 @@
 /**
  * main.js — Logistica
  * Unified JS file merging: page-1.js + page-2.js + script-4.js
- * ES6+ | No naming conflicts | Single DOMContentLoaded
+ *
+ * Template originally created by Mohammed Sabry
+ * Credit required: github.com/Mohammedsabry13
+ * Licensed under the MIT License.
  */
 "use strict";
 
